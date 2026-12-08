@@ -35,8 +35,8 @@ const EMAIL = 'malofeev-koss@ya.ru'
 const services = [
   {
     icon: Droplets,
-    title: 'Чистка жироуловителей',
-    desc: 'Механическая очистка жироуловителей всех типов — от бытовых под мойкой до промышленных объёмом 300 литров.',
+    title: 'Чистка жироуловителей, пескоуловителей',
+    desc: 'Механическая очистка жироуловителей, пескоуловителей под мойкой объёмом до 300 литров.',
     points: [
       'Удаление жировой корки и осадка',
       'Промывка и дезинфекция корпуса',
@@ -66,7 +66,7 @@ const services = [
       'Стикеры с датами чистки на оборудование',
       'Скидка 10% к разовому прайсу',
     ],
-    price: 'от 4 500 ₽/мес',
+    price: 'от 2 000 ₽/мес',
   },
 ]
 
@@ -74,7 +74,7 @@ const advantages = [
   {
     icon: Zap,
     title: 'Выезд за 3 часа',
-    desc: 'Принимаю заявки с 7:00 до 22:00. Экстренный выезд по Самаре — в течение 3 часов.',
+    desc: 'Принимаю заявки с 7:00 до 22:00. Экстренный выезд по Самаре — в течение 3 часов. Возможен ночной выезд.',
   },
   {
     icon: ShieldCheck,
@@ -98,28 +98,28 @@ const pricing = [
     volume: 'до 50 л',
     target: 'Бар, пекарня, кофейня, малое кафе',
     price: 'от 1 800 ₽',
-    time: '30–45 минут',
+    time: '15–45 минут',
     popular: false,
   },
   {
-    volume: '50–200 л',
+    volume: '50–100 л',
     target: 'Ресторан, кафе, столовая, фастфуд',
-    price: 'от 3 500 ₽',
+    price: 'от 3 000 ₽',
     time: '45–60 минут',
     popular: true,
   },
   {
-    volume: '200–500 л',
+    volume: '100–200 л',
     target: 'Сетевой ресторан, пищевое производство',
-    price: 'от 6 000 ₽',
+    price: 'от 5 000 ₽',
     time: '1–2 часа',
     popular: false,
   },
   {
-    volume: '500+ л',
+    volume: '200+ л',
     target: 'Завод, фабрика-кухня, больница, школа',
-    price: 'от 12 000 ₽',
-    time: '2–4 часа',
+    price: 'по договоренности',
+    time: 'по договоренности',
     popular: false,
   },
 ]
@@ -129,7 +129,7 @@ const segments = [
     icon: Utensils,
     title: 'Общепит',
     examples: 'Рестораны, кафе, столовые, фастфуд',
-    volume: '50–500 л',
+    volume: '40–100 л',
     frequency: 'Раз в месяц',
     desc: 'Основной сегмент. Требования СанПиН 2.3.6.1079-01 обязывают заведение иметь рабочий жироуловитель и журнал его обслуживания. Чек стабильный, частота регулярная.',
   },
@@ -138,22 +138,22 @@ const segments = [
     title: 'Малый общепит',
     examples: 'Бары, пекарни, кофейни, кулинарии',
     volume: 'до 50 л',
-    frequency: 'Раз в 1–2 месяца',
+    frequency: 'Раз в месяц',
     desc: 'Малый жироуловитель под мойкой. Чек невысокий, но клиентов много и почти все на повторных договорах. Идеальный сегмент для старта.',
   },
   {
     icon: Building2,
     title: 'Производство',
     examples: 'Пищевые цеха, школьные и больничные кухни, фабрики-кухни',
-    volume: '500+ л',
-    frequency: 'Раз в 2–4 недели',
+    volume: '100+ л',
+    frequency: 'Раз в 3–4 недели',
     desc: 'Высокий чек, но более сложное оборудование. Часто требуется договорное обслуживание и документооборот. Жёсткие требования к охране труда.',
   },
 ]
 
 const steps = [
   { num: '1', title: 'Заявка', desc: 'Звонок, MAX/Telegramm или форма на сайте. Уточняю тип жироуловителя и объём.' },
-  { num: '2', title: 'Выезд', desc: 'Приезжаю в течение 3 часов по Самаре или согласованного времени в пригороде.' },
+  { num: '2', title: 'Выезд', desc: 'Приезжаю в течение согласованного времени.' },
   { num: '3', title: 'Чистка', desc: 'Удаляю жировую массу, проверяю работу узлов. 30 минут – 3 часа.' },
   { num: '4', title: 'Документы', desc: 'Подписываем акт, клею стикер с датой следующей чистки, отправляю чек через «Мой налог».' },
 ]
@@ -170,7 +170,7 @@ const areas = [
 const faq = [
   {
     q: 'Как часто нужно чистить жироуловитель?',
-    a: 'По СанПиН — не реже одного раза в квартал. На практике рестораны и кафе с интенсивной кухней чистят 2 раза в месяц, бары и пекарни — 1 раз в месяц, производства — раз в 1–2 недели. После первой чистки я рекомендую оптимальный интервал под вашу нагрузку.',
+    a: 'По СанПиН — не реже одного раза в квартал. На практике рестораны и кафе с интенсивной кухней чистят 2 раза в месяц, бары и пекарни — 1 раз в месяц, производства — раз в 2 недели. После первой чистки я рекомендую оптимальный интервал под вашу нагрузку.',
   },
   {
     q: 'Какие документы вы выдаёте?',
@@ -190,7 +190,7 @@ const faq = [
   },
   {
     q: 'В какое время вы выезжаете?',
-    a: 'Принимаю заявки с 7:00 до 22:00 ежедневно. Экстренный выезд по Самаре — в течение 3 часов. В пригород (Новокуйбышевск, Чапаевск, Кинель) — по согласованию, обычно в день заявки или на следующий день.',
+    a: 'Принимаю заявки с 7:00 до 22:00 ежедневно. Экстренный выезд по Самаре — в ближайшее время. В пригород (Новокуйбышевск, Чапаевск, Кинель) — по согласованию, обычно в день заявки или на следующий день.',
   },
 ]
 
@@ -262,7 +262,7 @@ export default function Home() {
       }
     } catch {
       setStatus('err')
-      setErrorMsg('Ошибка сети. Позвоните или напишите в Telegram.')
+      setErrorMsg('Ошибка сети. Позвоните или напишите в МАХ.')
     }
   }
 
@@ -343,7 +343,7 @@ export default function Home() {
                 Чистка жироуловителей <br className="hidden sm:block" />и канализации в Самаре
               </h1>
               <p className="mt-5 text-base lg:text-lg text-white/85 max-w-xl">
-                Самозанятый специалист. Выезжаю за 3 часа, выдаю акт для Роспотребнадзора,
+                Самозанятый специалист. Выезжаю за 3 часа, выдаю акт чистки жироуловителя,
                 работаю с общепитом, малым бизнесом и пищевыми производствами. Без НДС —
                 дешевле крупных компаний.
               </p>
@@ -382,11 +382,11 @@ export default function Home() {
                   <div className="text-xs lg:text-sm text-white/70 mt-1">выезд по Самаре</div>
                 </div>
                 <div>
-                  <div className="text-2xl lg:text-3xl font-extrabold">120+</div>
+                  <div className="text-2xl lg:text-3xl font-extrabold">100+</div>
                   <div className="text-xs lg:text-sm text-white/70 mt-1">точек обслуживается</div>
                 </div>
                 <div>
-                  <div className="text-2xl lg:text-3xl font-extrabold">4 года</div>
+                  <div className="text-2xl lg:text-3xl font-extrabold">3 года</div>
                   <div className="text-xs lg:text-sm text-white/70 mt-1">опыт работы</div>
                 </div>
               </div>
@@ -395,7 +395,7 @@ export default function Home() {
             <div className="lg:col-span-5">
               <div className="bg-white/95 rounded-2xl p-6 shadow-2xl text-foreground">
                 <h3 className="text-lg font-bold mb-1">Оставить заявку</h3>
-                <p className="text-sm text-muted-foreground mb-4">Перезвоню в течение 15 минут в рабочее время</p>
+                <p className="text-sm text-muted-foreground mb-4">Перезвоню в ближайшее время</p>
                 <form onSubmit={submit} className="space-y-3">
                   <div>
                     <label className="block text-xs font-medium text-muted-foreground mb-1">Имя</label>
@@ -443,7 +443,7 @@ export default function Home() {
                   {status === 'ok' && (
                     <div className="flex items-center gap-2 text-sm text-primary font-medium bg-accent/60 rounded-md px-3 py-2">
                       <CheckCircle2 className="w-4 h-4" />
-                      Заявка принята. Перезвоню в течение 15 минут.
+                      Заявка принята. Перезвоню в ближайшее время.
                     </div>
                   )}
                   {status === 'err' && (
@@ -555,7 +555,7 @@ export default function Home() {
               <p className="text-sm">
                 <b className="text-primary">Договорное обслуживание — скидка 10%.</b> Фиксируем график,
                 вы получаете приоритетный выезд, стикеры на оборудование с датой следующей чистки и
-                напоминание в МАХ. От 4 500 ₽/мес за одну точку.
+                напоминание в МАХ. От 2 000 ₽/мес за одну точку.
               </p>
             </div>
           </div>
@@ -628,8 +628,8 @@ export default function Home() {
               <div className="text-xs font-semibold uppercase tracking-widest text-emerald-200 mb-2">География работы</div>
               <h2 className="text-2xl lg:text-4xl font-extrabold tracking-tight mb-4">Самара и пригород</h2>
               <p className="text-white/85 mb-6 max-w-xl">
-                Выезжаю во все районы Самары и города-спутники. По Самаре — выезд в течение 3 часов
-                с момента заявки. В пригороды — в день обращения или на следующий день по согласованию.
+                Выезжаю во все районы Самары и города-спутники. По Самаре — выезд в ближайшее время. 
+                В пригороды — в день обращения или на следующий день по согласованию.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 {areas.map((a) => (
@@ -706,7 +706,7 @@ export default function Home() {
               <h2 className="text-2xl lg:text-4xl font-extrabold tracking-tight mb-4">Свяжитесь любым удобным способом</h2>
               <p className="text-muted-foreground mb-6 max-w-md">
                 Принимаю заявки с 7:00 до 22:00. Если не удалось дозвониться — пишите в МАХ или
-                Telegram, отвечу в течение 15 минут.
+                Telegram, отвечу в ближайшее время.
               </p>
 
               <div className="space-y-3">
@@ -756,7 +756,7 @@ export default function Home() {
 
             <div className="bg-card rounded-2xl p-6 lg:p-8 border border-border">
               <h3 className="text-xl font-bold mb-1">Оставить заявку</h3>
-              <p className="text-sm text-muted-foreground mb-5">Заполните форму — перезвоню в течение 15 минут в рабочее время.</p>
+              <p className="text-sm text-muted-foreground mb-5">Заполните форму — перезвоню в ближайшее время.</p>
               <form onSubmit={submit} className="space-y-4">
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
@@ -863,7 +863,7 @@ export default function Home() {
             <div>
               <h4 className="text-sm font-bold text-white mb-3">Услуги</h4>
               <ul className="space-y-2 text-sm">
-                <li><a href="#services" className="hover:text-white">Чистка жироуловителей</a></li>
+                <li><a href="#services" className="hover:text-white">Чистка жироуловителей, пескоуловителей</a></li>
                 <li><a href="#services" className="hover:text-white">Чистка канализации</a></li>
                 <li><a href="#services" className="hover:text-white">Договорное обслуживание</a></li>
                 <li><a href="#pricing" className="hover:text-white">Тарифы</a></li>
@@ -883,7 +883,7 @@ export default function Home() {
             <div>
               <h4 className="text-sm font-bold text-white mb-3">Режим работы</h4>
               <ul className="space-y-2 text-sm text-white/70">
-                <li>Пн–Вс: 7:00–22:00</li>
+                <li>Пн–Вс: 7:00–22:00, возможны ночные выезды</li>
                 <li>Экстренный выезд: по договорённости</li>
                 <li>Заявки с сайта — круглосуточно</li>
               </ul>

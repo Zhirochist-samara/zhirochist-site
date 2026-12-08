@@ -42,7 +42,7 @@ const services = [
       'Промывка и дезинфекция корпуса',
       'Акт выполненных работ и фото до/после',
     ],
-    price: 'от 1 800 ₽',
+    price: 'от 2 000 ₽',
   },
   {
     icon: Wrench,
@@ -97,21 +97,21 @@ const pricing = [
   {
     volume: 'до 50 л',
     target: 'Бар, пекарня, кофейня, малое кафе',
-    price: 'от 1 800 ₽',
+    price: '2 000 ₽',
     time: '15–45 минут',
     popular: false,
   },
   {
     volume: '50–100 л',
     target: 'Ресторан, кафе, столовая, фастфуд',
-    price: 'от 3 000 ₽',
+    price: 'от 2 500 ₽',
     time: '45–60 минут',
     popular: true,
   },
   {
     volume: '100–200 л',
     target: 'Сетевой ресторан, пищевое производство',
-    price: 'от 5 000 ₽',
+    price: 'от 3 000 ₽',
     time: '1–2 часа',
     popular: false,
   },
@@ -750,7 +750,7 @@ export default function Home() {
 
               <div className="mt-5 flex items-center gap-3 text-sm bg-card rounded-xl p-4 border border-border">
                 <Clock className="w-5 h-5 text-primary" />
-                <span><b>Режим работы:</b> ежедневно, 7:00–22:00. Экстренные заявки — по договорённости.</span>
+                <span><b>Режим работы:</b> Круглосуточно, без выходных. Экстренные заявки — по договорённости.</span>
               </div>
             </div>
 

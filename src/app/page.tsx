@@ -99,7 +99,7 @@ const pricing = [
     target: 'Бар, пекарня, кофейня, малое кафе',
     price: '2 000 ₽',
     time: '15–45 минут',
-    popular: false,
+    popular: true,
   },
   {
     volume: '50–100 л',
